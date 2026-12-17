@@ -4,7 +4,9 @@ I'm an undergrad CS student building in Computer Vision, 3D/Diffusion, AI Agents
 I'm particularly interested in AI Research.  
 I've also built web apps for a living.
 
-### Open Source Contributions
+<br>
+
+#### Open Source Contributions
 
 **Model Integrations**
 - **huggingface/transformers**: BEVFormer ([PR](https://github.com/huggingface/transformers/pull/49836) · [Paper](https://arxiv.org/abs/2203.17270))
@@ -24,6 +26,3 @@ I've also built web apps for a living.
 **Issues**
 - **anomalyco/opentui**: [duplicate `registerEnvVar` bug](https://github.com/anomalyco/opentui/issues/1703)
 - **google-antigravity/antigravity-cli**: [model/effort cycle actions](https://github.com/google-antigravity/antigravity-cli/issues/1621)
-
-Find me here:  
-[Website](https://hasanfaesal.github.io) | [X/Twitter](https://x.com/_hasanfaesal) | [LinkedIn](https://www.linkedin.com/in/hasanfaesal) | [Hugging Face](https://huggingface.co/hasanfaesal) | [Email](mailto:hasanfaesal@outlook.com)
