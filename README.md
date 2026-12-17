@@ -4,8 +4,6 @@ I'm an undergrad CS student building in Computer Vision, 3D/Diffusion, AI Agents
 I'm particularly interested in AI Research.  
 I've also built web apps for a living.
 
-<br>
-
 #### Open Source Contributions
 
 **Model Integrations**
