@@ -4,7 +4,7 @@ I'm an undergrad CS student building in Computer Vision, 3D/Diffusion, AI Agents
 I'm particularly interested in AI Research.  
 I've also built web apps for a living.
 
-#### Open Source Contributions
+### Open Source Contributions
 
 **Model Integrations**
 - **huggingface/transformers**: BEVFormer ([PR](https://github.com/huggingface/transformers/pull/49836) · [Paper](https://arxiv.org/abs/2203.17270))
